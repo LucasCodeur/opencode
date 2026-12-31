@@ -1,0 +1,70 @@
+# Projects: exclude everything
+/Projects/**
+
+# Keep only Markdown documentation
+!/**/*.md
+!*.md
+
+# Keep installation and configuration scripts
+!**/*.sh
+!*.sh
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# Local configuration
+*.local
+*.local.*
+.local/
+
+# Backups and temporary files
+*.bak
+*.backup
+*.old
+*.orig
+*.swp
+*.swo
+*~
+tmp/
+temp/
+.cache/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.idea/
+.vscode/
+.history/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# Build artifacts
+build/
+dist/
+out/
+
+# Docker runtime data
+docker-data/
